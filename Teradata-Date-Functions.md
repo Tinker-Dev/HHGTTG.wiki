@@ -1,9 +1,3 @@
----
-categories:
-- Tech / Teradata
----
-## Teradata Dates
-
 |     |     |     |
 | --- | --- | --- |
 | Function | Description |     |
